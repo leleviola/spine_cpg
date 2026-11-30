@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spine_cpg"
+version = "0.1.0"
+description = "Colonna a tendini controllata da CPG di Hopf, simulata in MuJoCo"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mujoco>=3.0",
+    "numpy",
+    "matplotlib",
+    "pillow",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

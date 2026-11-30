@@ -1,0 +1,18 @@
+# risultati generati (rigenerabili con experiments/experiments.py)
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ambienti virtuali
+.venv/
+venv/
+
+# editor / sistema
+.vscode/
+.idea/
+.DS_Store
